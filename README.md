@@ -202,16 +202,6 @@ The report is descriptive and diagnostic. It makes no causal claims and contains
 ├── Project Requirements      Final project requirements
 └── Reports                   Screenshots of every report page
 ```
-
-## Getting Started
-
-1. Clone or download the repository.
-2. Open `Airlines_Analysis.pbix` from the `Project Files` folder in **Power BI Desktop**.
-3. If the data does not load, go to **Transform data > Data source settings** and point each source to the local `Data Source` folder.
-4. Start from the **Home** page and follow the navigation tiles.
-
-For the full technical reference, including page-by-page notes, the measure inventory and the validation log, see the documentation in the `Documentation` folder.
-
 ## Team
 
 | Name | Role |
