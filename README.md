@@ -5,16 +5,15 @@
 ### Routes, Reviews and Safety in one Power BI report
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-300_measures-1F3A5F?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-12_queries-2E7D6B?style=for-the-badge)
-![Figma](https://img.shields.io/badge/Figma-Page_backgrounds-A259FF?style=for-the-badge&logo=figma&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-5_sources-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power_Query-2E7D6B?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white)
 
 Final Project - Route Academy
 
 <br>
 
-<img src="assets/pages/home.png" alt="Airlines Analysis home page" width="860">
+<img src="Reports/P00_Home.png" alt="Airlines Analysis home page" width="860">
 
 </div>
 
@@ -70,9 +69,9 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 <br>
 
 <table>
-<tr><td width="50%"><b>Executive Summary</b><br><img src="assets/pages/executive-summary.png" alt="Executive Summary" width="100%"></td><td width="50%"><b>Network Overview</b><br><img src="assets/pages/network-overview.png" alt="Network Overview" width="100%"></td></tr>
-<tr><td width="50%"><b>Country Summary</b><br><img src="assets/pages/country-summary.png" alt="Country Summary" width="100%"></td><td width="50%"><b>Airport and Route Explorer</b><br><img src="assets/pages/airport-route-explorer.png" alt="Airport and Route Explorer" width="100%"></td></tr>
-<tr><td width="50%"><b>Aircraft and Equipment</b><br><img src="assets/pages/aircraft-equipment.png" alt="Aircraft and Equipment" width="100%"></td><td width="50%"></td></tr>
+<tr><td width="50%"><b>Executive Summary</b><br><img src="Reports/P01_Executive_Summary.png" alt="Executive Summary" width="100%"></td><td width="50%"><b>Network Overview</b><br><img src="Reports/P03_Network_Overview.png" alt="Network Overview" width="100%"></td></tr>
+<tr><td width="50%"><b>Country Summary</b><br><img src="Reports/P04_Country_Summary.png" alt="Country Summary" width="100%"></td><td width="50%"><b>Airport and Route Explorer</b><br><img src="Reports/P09_Airport_and_Route_Explorer.png" alt="Airport and Route Explorer" width="100%"></td></tr>
+<tr><td width="50%"><b>Aircraft and Equipment</b><br><img src="Reports/P10_Aircraft_and_Equipment.png" alt="Aircraft and Equipment" width="100%"></td><td width="50%"></td></tr>
 </table>
 
 </details>
@@ -82,8 +81,8 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 <br>
 
 <table>
-<tr><td width="50%"><b>Reviews By Date Summary</b><br><img src="assets/pages/reviews-by-date.png" alt="Reviews By Date Summary" width="100%"></td><td width="50%"><b>Reviews Analysis</b><br><img src="assets/pages/reviews-analysis.png" alt="Reviews Analysis" width="100%"></td></tr>
-<tr><td width="50%"><b>Traveller and Cabin</b><br><img src="assets/pages/traveller-cabin.png" alt="Traveller and Cabin" width="100%"></td><td width="50%"></td></tr>
+<tr><td width="50%"><b>Reviews By Date Summary</b><br><img src="Reports/P02_Reviews_By_Date_Summary.png" alt="Reviews By Date Summary" width="100%"></td><td width="50%"><b>Reviews Analysis</b><br><img src="Reports/P05_Reviews_Analysis.png" alt="Reviews Analysis" width="100%"></td></tr>
+<tr><td width="50%"><b>Traveller and Cabin</b><br><img src="Reports/P11_Traveller_and_Cabin.png" alt="Traveller and Cabin" width="100%"></td><td width="50%"></td></tr>
 </table>
 
 </details>
@@ -93,7 +92,7 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 <br>
 
 <table>
-<tr><td width="50%"><b>Safety Analysis</b><br><img src="assets/pages/safety-analysis.png" alt="Safety Analysis" width="100%"></td><td width="50%"><b>Safety Deep Dive</b><br><img src="assets/pages/safety-deep-dive.png" alt="Safety Deep Dive" width="100%"></td></tr>
+<tr><td width="50%"><b>Safety Analysis</b><br><img src="Reports/P06_Safety_Analysis.png" alt="Safety Analysis" width="100%"></td><td width="50%"><b>Safety Deep Dive</b><br><img src="Reports/P13_Safety_Deep_Dive.png" alt="Safety Deep Dive" width="100%"></td></tr>
 </table>
 
 </details>
@@ -103,8 +102,8 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 <br>
 
 <table>
-<tr><td width="50%"><b>Airline Scorecard</b><br><img src="assets/pages/airline-scorecard.png" alt="Airline Scorecard" width="100%"></td><td width="50%"><b>Airline Profile</b><br><img src="assets/pages/airline-profile.png" alt="Airline Profile" width="100%"></td></tr>
-<tr><td width="50%"><b>Airline Lifecycle</b><br><img src="assets/pages/airline-lifecycle.png" alt="Airline Lifecycle" width="100%"></td><td width="50%"><b>Risk vs Reputation</b><br><img src="assets/pages/risk-vs-reputation.png" alt="Risk vs Reputation" width="100%"></td></tr>
+<tr><td width="50%"><b>Airline Scorecard</b><br><img src="Reports/P07_Airline_Scorecard.png" alt="Airline Scorecard" width="100%"></td><td width="50%"><b>Airline Profile</b><br><img src="Reports/P08_Airline_Profile.png" alt="Airline Profile" width="100%"></td></tr>
+<tr><td width="50%"><b>Airline Lifecycle</b><br><img src="Reports/P12_Airline_Lifecycle.png" alt="Airline Lifecycle" width="100%"></td><td width="50%"><b>Risk vs Reputation</b><br><img src="Reports/P14_Risk_vs_Reputation.png" alt="Risk vs Reputation" width="100%"></td></tr>
 </table>
 
 </details>
@@ -114,8 +113,8 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 <br>
 
 <table>
-<tr><td width="50%"><b>Data Quality and Documentation</b><br><img src="assets/pages/data-quality.png" alt="Data Quality and Documentation" width="100%"></td><td width="50%"><b>Tooltip: Airline Trend</b><br><img src="assets/pages/tooltip-airline-trend.png" alt="Tooltip: Airline Trend" width="100%"></td></tr>
-<tr><td width="50%"><b>Tooltip: Airport</b><br><img src="assets/pages/tooltip-airport.png" alt="Tooltip: Airport" width="100%"></td><td width="50%"></td></tr>
+<tr><td width="50%"><b>Data Quality and Documentation</b><br><img src="Reports/P15_Data_Quality_and_Documentation.png" alt="Data Quality and Documentation" width="100%"></td><td width="50%"><b>Tooltip: Airline Trend</b><br><img src="Reports/T1_Tooltip_Airline.png" alt="Tooltip: Airline Trend" width="100%"></td></tr>
+<tr><td width="50%"><b>Tooltip: Airport</b><br><img src="Reports/T2_Tooltip_Airport.png" alt="Tooltip: Airport" width="100%"></td><td width="50%"></td></tr>
 </table>
 
 </details>
@@ -135,7 +134,7 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 One central table, **Dim_Airline**, connects the facts. Facts hold events, dimensions describe them. Dark boxes are fact tables, outlined boxes are dimensions and shaded boxes are helper tables. Dashed lines are inactive relationships, activated only inside specific DAX measures.
 
 <div align="center">
-<img src="assets/data-model.png" alt="Data model" width="860">
+<img src="Project%20Files/Modeling.png" alt="Data model" width="860">
 </div>
 
 - **12 core tables**, 15 relationships, 4 of them inactive.
@@ -194,21 +193,20 @@ The report is descriptive and diagnostic. It makes no causal claims and contains
 
 ```
 .
-├── assets                    Images used in this README
 ├── Data Source               Five cleaned Excel workbooks
 ├── Documentation             Full project documentation (DOCX and PDF)
 ├── Figma Backgrounds         Page background designs
 ├── Figma Backgrounds Titled  Page backgrounds with titles
 ├── Presentation              Final project presentation
-├── Project Files             Project working files
+├── Project Files             Power BI file and data model image
 ├── Project Requirements      Final project requirements
-└── Reports                   Power BI report
+└── Reports                   Screenshots of every report page
 ```
 
 ## Getting Started
 
 1. Clone or download the repository.
-2. Open the report from the `Reports` folder in **Power BI Desktop**.
+2. Open `Airlines_Analysis.pbix` from the `Project Files` folder in **Power BI Desktop**.
 3. If the data does not load, go to **Transform data > Data source settings** and point each source to the local `Data Source` folder.
 4. Start from the **Home** page and follow the navigation tiles.
 
