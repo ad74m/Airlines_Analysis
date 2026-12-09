@@ -268,12 +268,6 @@ Health     = (40 x Reputation + 40 x Safety + 20 x Network) / 100     default we
 
 ---
 
-## Limitations
-
-> [!WARNING]
-> The report is descriptive and diagnostic. It makes no causal claims and contains no financial, punctuality, pricing or passenger-volume data. Airlines with no recorded accident cannot be distinguished from airlines outside the safety file. It should be read as a structured way of looking at the available evidence, not as a ranking of airlines by safety or quality.
-
----
 
 ## Repository Structure
 
