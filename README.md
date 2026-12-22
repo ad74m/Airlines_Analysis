@@ -1,15 +1,7 @@
 <div align="center">
 
-<img src="Reports/P00_Home.png" alt="Airlines Analysis home page" width="100%">
+<img src="Readme_Assets/hero.svg" alt="Airlines Analysis: Routes, Reviews, Safety" width="100%">
 
-<br><br>
-
-# AIRLINES ANALYSIS
-
-### Network &nbsp;·&nbsp; Reputation &nbsp;·&nbsp; Safety
-**One airline identifier. Three lenses. Sixteen interactive Power BI pages.**
-
-### Tools
 <br>
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -18,64 +10,53 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white)
 
-![Final Project](https://img.shields.io/badge/Final_Project-Route_Academy-1F6FB2?style=flat-square)
-![Pages](https://img.shields.io/badge/Report_Pages-16-7B3FA0?style=flat-square)
-![Airlines](https://img.shields.io/badge/Airlines-12%2C188-2E7D6B?style=flat-square)
-![Routes](https://img.shields.io/badge/Routes-59%2C627-E8590C?style=flat-square)
-![Reviews](https://img.shields.io/badge/Reviews-20%2C815-C2255C?style=flat-square)
-
 <br>
 
-[**Overview**](#overview) &nbsp;|&nbsp;
-[**Dashboards**](#dashboard-gallery) &nbsp;|&nbsp;
-[**Data Model**](#data-model) &nbsp;|&nbsp;
-[**Method**](#analytical-method) &nbsp;|&nbsp;
-[**Findings**](#key-observations) &nbsp;|&nbsp;
-[**Team**](#team)
+<table>
+<tr>
+<td align="center" width="130"><a href="#overview"><img src="Readme_Assets/icon_overview.svg" width="40" alt=""><br><b>Overview</b></a></td>
+<td align="center" width="130"><a href="#dashboard-gallery"><img src="Readme_Assets/icon_dashboard-gallery.svg" width="40" alt=""><br><b>Dashboards</b></a></td>
+<td align="center" width="130"><a href="#data-model"><img src="Readme_Assets/icon_data-model.svg" width="40" alt=""><br><b>Data Model</b></a></td>
+<td align="center" width="130"><a href="#analytical-method"><img src="Readme_Assets/icon_analytical-method.svg" width="40" alt=""><br><b>Method</b></a></td>
+<td align="center" width="130"><a href="#key-observations"><img src="Readme_Assets/icon_key-observations.svg" width="40" alt=""><br><b>Findings</b></a></td>
+<td align="center" width="130"><a href="#team"><img src="Readme_Assets/icon_team.svg" width="40" alt=""><br><b>Team</b></a></td>
+</tr>
+</table>
 
 </div>
 
----
+<br>
 
-## Overview
+<img src="Readme_Assets/stats.png" alt="12,188 airlines, 59,627 routes, 20,815 reviews, 919 safety events, 300 DAX measures, 16 report pages" width="100%">
+
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
+
+<a id="overview"></a>
+
+## <img src="Readme_Assets/icon_overview.svg" width="30" alt="">&nbsp; Overview
 
 Choosing an airline means weighing three kinds of evidence that are normally published in separate places: where the airline flies, what passengers say about it, and what has gone wrong. A highly rated airline can have a troubling safety record, and a safe one can be poorly reviewed. Raw numbers also mislead, because airlines with very few reviews or incomplete records distort rankings.
 
 This project joins the three sources into a single model keyed on one airline identifier, and delivers a **sixteen-page Power BI report** that compares airlines on **network, reputation and safety**, while keeping every data limitation visible.
 
+<img src="Readme_Assets/coverage.svg" alt="Only 90 of 12,188 airlines are covered by all three lenses" width="100%">
+
 > [!IMPORTANT]
 > Only **90 airlines** are covered by all three lenses. The report is built around this fact rather than hiding it.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Project at a Glance
+<a id="dashboard-gallery"></a>
 
-<table align="center" width="100%">
-<tr>
-<td align="center" width="33%"><h2>12,188</h2><b>Airlines</b><br><sub>2,545 active · 9,643 defunct</sub></td>
-<td align="center" width="33%"><h2>59,627</h2><b>Routes</b><br><sub>350 airlines · 2,983 airports</sub></td>
-<td align="center" width="33%"><h2>20,815</h2><b>Passenger Reviews</b><br><sub>2002 to 2025 · 19,876 matched to 426 airlines</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%"><h2>919</h2><b>Safety Events</b><br><sub>2000 to 2026 · 558 airlines</sub></td>
-<td align="center" width="33%"><h2>300</h2><b>DAX Measures</b><br><sub>Organized in 15 display folders</sub></td>
-<td align="center" width="33%"><h2>16</h2><b>Report Pages</b><br><sub>Plus 2 tooltip pages and 1 drill-through page</sub></td>
-</tr>
-</table>
+## <img src="Readme_Assets/icon_dashboard-gallery.svg" width="30" alt="">&nbsp; Dashboard Gallery
 
----
+The Home page is the navigation hub. Pages are grouped into five sections.
 
-## Dashboard Gallery
-
-The Home page is the navigation hub. Pages are grouped into five sections, each with its own color.
+<img src="Reports/P00_Home.png" alt="Home page" width="100%">
 
 <br>
 
-<div align="center">
-
-![Network](https://img.shields.io/badge/NETWORK-5_pages-1F6FB2?style=for-the-badge)
-
-</div>
+<img src="Readme_Assets/section_network.svg" alt="Network, 5 pages" width="100%">
 
 <table>
 <tr>
@@ -94,11 +75,7 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 
 <br>
 
-<div align="center">
-
-![Reputation](https://img.shields.io/badge/REPUTATION-3_pages-7B3FA0?style=for-the-badge)
-
-</div>
+<img src="Readme_Assets/section_reputation.svg" alt="Reputation, 3 pages" width="100%">
 
 <table>
 <tr>
@@ -113,11 +90,7 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 
 <br>
 
-<div align="center">
-
-![Safety](https://img.shields.io/badge/SAFETY-2_pages-C92A2A?style=for-the-badge)
-
-</div>
+<img src="Readme_Assets/section_safety.svg" alt="Safety, 2 pages" width="100%">
 
 <table>
 <tr>
@@ -128,11 +101,7 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 
 <br>
 
-<div align="center">
-
-![Deep Dives](https://img.shields.io/badge/DEEP_DIVES-4_pages-2E7D6B?style=for-the-badge)
-
-</div>
+<img src="Readme_Assets/section_deepdives.svg" alt="Deep Dives, 4 pages" width="100%">
 
 <table>
 <tr>
@@ -147,11 +116,7 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 
 <br>
 
-<div align="center">
-
-![Documentation](https://img.shields.io/badge/DOCUMENTATION_%26_TOOLTIPS-3_pages-E8590C?style=for-the-badge)
-
-</div>
+<img src="Readme_Assets/section_docs.svg" alt="Documentation and Tooltips, 3 pages" width="100%">
 
 <table>
 <tr>
@@ -176,9 +141,11 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 | **Tooltip pages** | Two custom tooltips for airlines and airports |
 | **Adjustable thresholds** | Minimum reviews, minimum routes, top N, score weights, cutoff date |
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Data Sources
+<a id="data-sources"></a>
+
+## <img src="Readme_Assets/icon_data-sources.svg" width="30" alt="">&nbsp; Data Sources
 
 | File | Model table | Rows | Content |
 |---|---|---:|---|
@@ -188,9 +155,11 @@ The Home page is the navigation hub. Pages are grouped into five sections, each 
 | `accidents_events_clean.xlsx` | Fact_Accidents | 919 | Event type, date, aircraft, fatalities, hull loss |
 | `airline_safety_summary.xlsx` | Safety_Summary | 558 | Per-airline accident totals |
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Data Model
+<a id="data-model"></a>
+
+## <img src="Readme_Assets/icon_data-model.svg" width="30" alt="">&nbsp; Data Model
 
 One central table, **Dim_Airline**, connects the facts. Facts hold events, dimensions describe them. Dark boxes are fact tables, outlined boxes are dimensions and shaded boxes are helper tables. Dashed lines are inactive relationships, activated only inside specific DAX measures.
 
@@ -204,9 +173,11 @@ One central table, **Dim_Airline**, connects the facts. Facts hold events, dimen
 - A **bridge table** splits aircraft codes into 84,040 route-aircraft rows to resolve the many-to-many link.
 - Airline names are not unique (12,188 identifiers, 10,971 distinct names), so **`airline_id` is the only join key**.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Data Preparation
+<a id="data-preparation"></a>
+
+## <img src="Readme_Assets/icon_data-preparation.svg" width="30" alt="">&nbsp; Data Preparation
 
 Cleaning was done in Power Query, and each data problem and its decision is recorded in a Data Decision Log inside the report.
 
@@ -220,26 +191,25 @@ Cleaning was done in Power Query, and each data problem and its decision is reco
 | "Unknown" categories | Preserved as a separate category |
 | Duplicate or blank accident IDs | Removed |
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Analytical Method
+<a id="analytical-method"></a>
+
+## <img src="Readme_Assets/icon_analytical-method.svg" width="30" alt="">&nbsp; Analytical Method
 
 **Eligibility before comparison.** An airline needs a minimum number of matched reviews (default 30) before it is rated, ranked or scored. Yearly ratings require at least 5 reviews.
 
 ### Quadrant Classification (Risk vs Reputation)
 
 <div align="center">
-
-| | **Not risky** | **Risky** |
-|---|:---:|:---:|
-| **High rating** | **Star** | **Loved but risky** |
-| **Low rating** | **Safe but disliked** | **Watch list** |
-
+<img src="Readme_Assets/quadrant.png" alt="Quadrant: Star, Loved but risky, Safe but disliked, Watch list" width="760">
 </div>
 
 ### Health Score
 
 Weights are adjustable from the report.
+
+<img src="Readme_Assets/health_score.png" alt="Health score weights: Reputation 40%, Safety 40%, Network 20%" width="100%">
 
 ```
 Reputation = 10 x Bayesian average rating
@@ -252,25 +222,19 @@ Health     = (40 x Reputation + 40 x Safety + 20 x Network) / 100     default we
 > [!NOTE]
 > The Bayesian adjustment pulls the ratings of airlines with few reviews toward the overall average, so a high score requires both a good rating and enough evidence.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Key Observations
+<a id="key-observations"></a>
 
-<table>
-<tr>
-<td width="50%"><h4>The three lenses overlap very little</h4>Only 90 airlines have routes, reviews and safety records together, which limits every cross-lens page.</td>
-<td width="50%"><h4>Ratings declined over time</h4>The average rating is 5.60 before 2020 and 3.32 afterwards, though recent review volume is thin.</td>
-</tr>
-<tr>
-<td width="50%"><h4>Review voice is concentrated</h4>China holds 11.8% of routes but 1.6% of reviews.</td>
-<td width="50%"><h4>Most safety counts have no exposure denominator</h4>Only accidents per 1,000 routes and per 10 airline-years adjust for size.</td>
-</tr>
-</table>
+## <img src="Readme_Assets/icon_key-observations.svg" width="30" alt="">&nbsp; Key Observations
 
----
+<img src="Readme_Assets/observations.png" alt="Key observations: only 90 airlines overlap; ratings fell from 5.60 to 3.32; China holds 11.8% of routes but 1.6% of reviews; most safety counts lack an exposure denominator" width="100%">
 
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Repository Structure
+<a id="repository-structure"></a>
+
+## <img src="Readme_Assets/icon_repository-structure.svg" width="30" alt="">&nbsp; Repository Structure
 
 ```
 .
@@ -281,21 +245,18 @@ Health     = (40 x Reputation + 40 x Safety + 20 x Network) / 100     default we
 ├── Presentation              Final project presentation
 ├── Project Files             Power BI file and data model image
 ├── Project Requirements      Final project requirements
+├── Readme_Assets             Graphics used in this README
 └── Reports                   Screenshots of every report page
 ```
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Team
+<a id="team"></a>
 
-<div align="center">
+## <img src="Readme_Assets/icon_team.svg" width="30" alt="">&nbsp; Team
 
-| **Adham Ashraf** | **Ahmed Sameh** | **Muhammad Tarek** |
-|:---:|:---:|:---:|
-| Team Leader | Team Participant | Team Participant |
+<img src="Readme_Assets/team.png" alt="Adham Ashraf (Team Leader), Ahmed Sameh and Muhammad Tarek (Team Participants)" width="100%">
 
 <br>
 
-<sub>Final Project &nbsp;·&nbsp; Route Academy</sub>
-
-</div>
+<img src="Readme_Assets/footer.png" alt="Airlines Analysis, Final Project, Route Academy" width="100%">
