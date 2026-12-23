@@ -259,4 +259,8 @@ Health     = (40 x Reputation + 40 x Safety + 20 x Network) / 100     default we
 
 <br>
 
+<img src="Readme_Assets/Airlines_Poster.jpg" alt="Airlines Analysis poster: the dashboard pages and Team Maadi, Route graduation project" width="100%">
+
+<br>
+
 <img src="Readme_Assets/footer.png" alt="Airlines Analysis, Final Project, Route Academy" width="100%">
