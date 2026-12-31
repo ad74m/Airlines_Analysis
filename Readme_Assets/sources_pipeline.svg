@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="452" viewBox="0 0 1600 452" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect width="1600" height="100%" fill="none"/><text x="0" y="26" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#19181B" letter-spacing="-0.3">Five workbooks, one grain each, joined on airline_id</text><text x="0" y="52" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#6E6A63">Five loaded tables, seven derived inside the report: twelve in the model.</text>
+<rect x="0" y="82" width="700" height="316" rx="14" fill="#FAF8F2" stroke="#E2DED4"/>
+<text x="24" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#6E6A63" letter-spacing="1.6">WORKBOOK → MODEL TABLE → ROWS</text>
+<rect x="24" y="128" width="5" height="38" rx="2.5" fill="#2A7DE1"/>
+<text x="42" y="144" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#19181B">airlines_clean.xlsx</text>
+<text x="42" y="162" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Dim_Airline</text>
+<text x="676" y="155" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#19181B" text-anchor="end">12,188</text>
+<rect x="24" y="180" width="5" height="38" rx="2.5" fill="#2E7D6B"/>
+<text x="42" y="196" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#19181B">routes_enriched.xlsx</text>
+<text x="42" y="214" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Fact_Routes</text>
+<text x="676" y="207" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#19181B" text-anchor="end">59,627</text>
+<rect x="24" y="232" width="5" height="38" rx="2.5" fill="#E09A16"/>
+<text x="42" y="248" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#19181B">skytrax_reviews.xlsx</text>
+<text x="42" y="266" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Fact_Reviews</text>
+<text x="676" y="259" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#19181B" text-anchor="end">20,815</text>
+<rect x="24" y="284" width="5" height="38" rx="2.5" fill="#E23D3D"/>
+<text x="42" y="300" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#19181B">accidents_events_clean.xlsx</text>
+<text x="42" y="318" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Fact_Accidents</text>
+<text x="676" y="311" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#19181B" text-anchor="end">919</text>
+<rect x="24" y="336" width="5" height="38" rx="2.5" fill="#5B4B9E"/>
+<text x="42" y="352" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" fill="#19181B">airline_safety_summary.xlsx</text>
+<text x="42" y="370" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Safety_Summary</text>
+<text x="676" y="363" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#19181B" text-anchor="end">558</text>
+<path d="M 716 240.0 L 764 240.0" stroke="#C9C3B6" stroke-width="2.5"/>
+<path d="M 756 234.0 L 766 240.0 L 756 246.0" fill="none" stroke="#C9C3B6" stroke-width="2.5"/>
+<rect x="782" y="82" width="330" height="316" rx="14" fill="#F1F4FB" stroke="#C7D2EA"/>
+<text x="806" y="116" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#3D4E85" letter-spacing="1.6">THE MODEL</text>
+<text x="806" y="162" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#19181B">12</text>
+<text x="870" y="162" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6E6A63">tables</text>
+<text x="806" y="206" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#19181B">15</text>
+<text x="870" y="206" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#6E6A63">relationships, 4 inactive</text>
+<text x="806" y="254" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#6E6A63">One row per airline in</text>
+<text x="806" y="274" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#6E6A63">Dim_Airline; routes, reviews and</text>
+<text x="806" y="294" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#6E6A63">events all join to it.</text>
+<text x="806" y="328" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#3D4E85">7 more tables derived:</text>
+<text x="806" y="348" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Airport, Aircraft, Bridge, Scores,</text>
+<text x="806" y="366" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#6E6A63">Words, Date, Year</text>
+<path d="M 1132 240.0 L 1180 240.0" stroke="#C9C3B6" stroke-width="2.5"/>
+<path d="M 1172 234.0 L 1182 240.0 L 1172 246.0" fill="none" stroke="#C9C3B6" stroke-width="2.5"/>
+<rect x="1198" y="82" width="402" height="316" rx="14" fill="#F2F8F6" stroke="#C3DDD6"/>
+<text x="1222" y="116" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#2E7D6B" letter-spacing="1.6">THE REPORT</text>
+<text x="1222" y="160" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#2E7D6B">16</text>
+<text x="1300" y="160" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#6E6A63">report pages</text>
+<text x="1222" y="226" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#E09A16">2</text>
+<text x="1278" y="226" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#6E6A63">tooltip pages</text>
+<text x="1222" y="292" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="700" fill="#5B4B9E">300</text>
+<text x="1322" y="292" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#6E6A63">DAX measures</text>
+<text x="1222" y="364" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#6E6A63">One airline dimension drives all</text>
+<text x="1222" y="382" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#6E6A63">three lenses the same way.</text>
+</svg>
