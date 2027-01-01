@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Readme_Assets/hero.png" alt="Airlines Analysis: Routes, Reviews, Safety" width="100%">
+<img src="Readme_Assets/hero.svg" alt="Airlines Analysis: Routes, Reviews, Safety" width="100%">
 
 <br>
 
@@ -12,12 +12,16 @@
 
 <br>
 
-[![Overview](https://img.shields.io/badge/Overview-2880E4?style=for-the-badge)](#overview)
-[![Dashboards](https://img.shields.io/badge/Dashboards-1EA68C?style=for-the-badge)](#dashboard-gallery)
-[![Data Model](https://img.shields.io/badge/Data_Model-F5A623?style=for-the-badge)](#data-model)
-[![Method](https://img.shields.io/badge/Method-E23E3E?style=for-the-badge)](#analytical-method)
-[![Findings](https://img.shields.io/badge/Findings-8C62DC?style=for-the-badge)](#key-observations)
-[![Team](https://img.shields.io/badge/Team-6B7280?style=for-the-badge)](#team)
+<table>
+<tr>
+<td align="center" width="130"><a href="#overview"><img src="Readme_Assets/icon_overview.svg" width="40" alt=""><br><b>Overview</b></a></td>
+<td align="center" width="130"><a href="#dashboard-gallery"><img src="Readme_Assets/icon_dashboard-gallery.svg" width="40" alt=""><br><b>Dashboards</b></a></td>
+<td align="center" width="130"><a href="#data-model"><img src="Readme_Assets/icon_data-model.svg" width="40" alt=""><br><b>Data Model</b></a></td>
+<td align="center" width="130"><a href="#analytical-method"><img src="Readme_Assets/icon_analytical-method.svg" width="40" alt=""><br><b>Method</b></a></td>
+<td align="center" width="130"><a href="#key-observations"><img src="Readme_Assets/icon_key-observations.svg" width="40" alt=""><br><b>Findings</b></a></td>
+<td align="center" width="130"><a href="#team"><img src="Readme_Assets/icon_team.svg" width="40" alt=""><br><b>Team</b></a></td>
+</tr>
+</table>
 
 </div>
 
@@ -25,9 +29,11 @@
 
 <img src="Readme_Assets/stats.png" alt="12,188 airlines, 59,627 routes, 20,815 reviews, 919 safety events, 300 DAX measures, 16 report pages" width="100%">
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Overview
+<a id="overview"></a>
+
+## <img src="Readme_Assets/icon_overview.svg" width="30" alt="">&nbsp; Overview
 
 **The problem.** Judging an airline means weighing three kinds of evidence that are published in separate places: where it flies, what passengers say about it, and what has gone wrong. No single view puts them side by side, so a well-rated airline can carry a troubling safety record and a safe airline can be poorly reviewed. Raw numbers mislead as well, because an airline with a handful of reviews or half-empty records distorts any ranking it lands in.
 
@@ -35,7 +41,7 @@
 
 **What was built.** A single Power BI report: **16 report pages plus 2 tooltip pages**, a **12-table star-style model** fed by five cleaned workbooks, and **300 DAX measures in 15 display folders**. One airline dimension drives routes, reviews and accidents, so every page reads the same airline the same way.
 
-<img src="Readme_Assets/coverage.png" alt="Only 90 of 12,188 airlines are covered by all three lenses" width="100%">
+<img src="Readme_Assets/coverage.svg" alt="Only 90 of 12,188 airlines are covered by all three lenses" width="100%">
 
 > [!IMPORTANT]
 > Only **90 airlines** of 12,188 have routes, reviews and a safety record together. The report is built around this fact rather than hiding it: the Executive Summary page shows the coverage of each lens before any comparison starts.
@@ -56,9 +62,11 @@ Eight steps took the five sheets to the finished report, and each one produced s
 - **07 Build.** Visuals, slicers, page navigation, drill-through, bookmarks and tooltip pages placed on those backgrounds.
 - **08 Deliver.** Nine reconciliation checks at zero, ten data decisions logged on page P15, then documentation and the presentation.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Dashboard Gallery
+<a id="dashboard-gallery"></a>
+
+## <img src="Readme_Assets/icon_dashboard-gallery.svg" width="30" alt="">&nbsp; Dashboard Gallery
 
 The Home page is the navigation hub: 15 page cards grouped by lens, the All / Active / Defunct buttons, and a shortcut to the data decisions. The pages then run network, then reputation, then safety.
 
@@ -66,7 +74,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_network.png" alt="Network, 5 pages" width="100%">
+<img src="Readme_Assets/section_network.svg" alt="Network, 5 pages" width="100%">
 
 <table>
 <tr>
@@ -85,7 +93,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_reputation.png" alt="Reputation, 3 pages" width="100%">
+<img src="Readme_Assets/section_reputation.svg" alt="Reputation, 3 pages" width="100%">
 
 <table>
 <tr>
@@ -100,7 +108,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_safety.png" alt="Safety, 2 pages" width="100%">
+<img src="Readme_Assets/section_safety.svg" alt="Safety, 2 pages" width="100%">
 
 <table>
 <tr>
@@ -111,7 +119,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_deepdives.png" alt="Deep Dives, 4 pages" width="100%">
+<img src="Readme_Assets/section_deepdives.svg" alt="Deep Dives, 4 pages" width="100%">
 
 <table>
 <tr>
@@ -126,7 +134,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_docs.png" alt="Documentation and Tooltips, 3 pages" width="100%">
+<img src="Readme_Assets/section_docs.svg" alt="Documentation and Tooltips, 3 pages" width="100%">
 
 <table>
 <tr>
@@ -151,9 +159,11 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 | **Tooltip pages** | Two custom tooltips for airlines and airports |
 | **Adjustable thresholds** | Minimum reviews, minimum routes, top N, score weights, cutoff date |
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Data Sources
+<a id="data-sources"></a>
+
+## <img src="Readme_Assets/icon_data-sources.svg" width="30" alt="">&nbsp; Data Sources
 
 Five workbooks, one grain each, joined on `airline_id`.
 
@@ -177,9 +187,11 @@ The five files do not cover the same airlines, and that shapes the whole report:
 | With a safety record | 558 | A row exists only for airlines with at least one recorded event |
 | **On all three lenses** | **90** | The only airlines that can be compared end to end |
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Data Model
+<a id="data-model"></a>
+
+## <img src="Readme_Assets/icon_data-model.svg" width="30" alt="">&nbsp; Data Model
 
 One central table, **Dim_Airline**, sits at the centre and connects the facts: routes, reviews and accidents all join to it on `airline_id`. The diagram below is the entity-relationship view of all twelve tables, each one listing its full set of columns, with every relationship drawn from one key column to the other. It is drawn in one colour on a light ground: a thin frame around each table, a light band across its header, a solid line for an active relationship and a dashed line for an inactive one. Each end uses crow's-foot notation: a single bar with a `1` on the one side, three prongs on the many side.
 
@@ -213,9 +225,11 @@ One central table, **Dim_Airline**, sits at the centre and connects the facts: r
 - `Safety_Summary` joins `Dim_Airline` one to one. `Bridge_Route_Equipment` sits between `Fact_Routes` and `Dim_Aircraft` to carry the aircraft codes.
 - Airline names are not unique (12,188 identifiers, 10,997 distinct names), so **`airline_id` is the only join key**. Joining on names would silently merge different airlines.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Data Preparation
+<a id="data-preparation"></a>
+
+## <img src="Readme_Assets/icon_data-preparation.svg" width="30" alt="">&nbsp; Data Preparation
 
 Cleaning was done in Power Query, and each problem and its decision is recorded in a Data Decision Log on page P15. Each trap below would have broken a measure if it had been left alone.
 
@@ -234,9 +248,11 @@ Cleaning was done in Power Query, and each problem and its decision is recorded 
 | "Unknown" cabin, traveller type and verification | Preserved as a separate category, not deleted |
 | Duplicate or blank accident IDs | Removed |
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Analytical Method
+<a id="analytical-method"></a>
+
+## <img src="Readme_Assets/icon_analytical-method.svg" width="30" alt="">&nbsp; Analytical Method
 
 **Eligibility before comparison.** An airline needs a minimum number of matched reviews (default 30) before it is rated, ranked or scored. Yearly ratings require at least 5 reviews, so a single review cannot become a trend.
 
@@ -264,9 +280,11 @@ Health     = (40 x Reputation + 40 x Safety + 20 x Network) / 100     default we
 > [!NOTE]
 > An airline with no recorded accident receives full safety points. Zero means nothing is recorded, not that nothing happened, and the ranking says so.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Key Observations
+<a id="key-observations"></a>
+
+## <img src="Readme_Assets/icon_key-observations.svg" width="30" alt="">&nbsp; Key Observations
 
 <img src="Readme_Assets/observations.png" alt="Key observations: only 90 airlines overlap; ratings fell from 5.60 to 3.32; China holds 11.8% of routes but 1.6% of reviews; most safety counts lack an exposure denominator" width="100%">
 
@@ -286,9 +304,11 @@ Health     = (40 x Reputation + 40 x Safety + 20 x Network) / 100     default we
 - **Association is not cause.** The key influencers visual shows which category travels with a recommendation, not what produced it.
 - **939 reviews belong to no airline** and appear only in totals.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Repository Structure
+<a id="repository-structure"></a>
+
+## <img src="Readme_Assets/icon_repository-structure.svg" width="30" alt="">&nbsp; Repository Structure
 
 ```
 .
@@ -341,18 +361,20 @@ The same eighteen pages with the title, subtitle and visual captions drawn into 
 
 - **`Final Project Requirements.pdf`**: the brief the project was graded against, 76 pages. It sets the business case, the source data guide, the eight data traps, the twelve required tables, the page-by-page contents and visual mockups, the measure catalogue and the validation rules, so it is the reference for what each page had to contain.
 
-### `Readme_Assets`
+### `Readme_Assets` (9.3 MB)
 
 The images this README is built from. None of them is used inside the report.
 
-- **`hero.png`**: the title banner: the project logo and a boarding pass with the four headline counts and the 90-airline badge.
+- **`hero.svg` / `hero.png`**: the title banner at the top, drawn as a boarding pass with the four headline counts and the 90-airline badge.
 - **`stats.png`**: the six-number strip under the banner: airlines, routes, reviews, safety events, measures and pages.
-- **`coverage.png`**: the coverage chart in the overview, showing how few airlines carry all three lenses.
-- **`build_steps.png`**: the build steps, from brief to delivery.
-- **`sources_pipeline.png`**: the five workbooks feeding the twelve tables and the report.
-- **`data_traps.png`**: the ten data traps and the decision taken for each.
-- **`Airlines_Data_Model.svg` / `Airlines_Data_Model.png`**: the entity-relationship diagram in the Data Model section. The SVG draws itself once on load and stays still when the reader asks for reduced motion; the PNG is the same diagram as a still image.
-- **`section_*.png`** (5 files): the ticket banners that open each part of the gallery (network, reputation, safety, deep dives, documentation).
+- **`Airlines_Data_Model.svg` / `Airlines_Data_Model.png`**: the entity-relationship diagram in the Data Model section, drawn in one colour on a light ground with a thin frame around every table. The SVG draws itself once on load and stays still when the reader asks for reduced motion; the PNG is the same diagram as a still image.
+- **`build_steps.png` / `build_steps.svg`**: the eight build steps, from brief to delivery.
+- **`sources_pipeline.png` / `sources_pipeline.svg`**: the five workbooks feeding the twelve tables.
+- **`data_traps.png` / `data_traps.svg`**: the ten data traps and the decision taken for each.
+- **`icon_*.svg`** (9 files): the section icons used in the navigation table and in the section headings.
+- **`section_*.svg`** (5 files) with matching `.png`: the coloured banners that open each part of the gallery (network, reputation, safety, deep dives, documentation).
+- **`divider.svg`**: the thin divider between sections.
+- **`coverage.png` / `coverage.svg`**: the coverage chart in the overview, showing how few airlines carry all three lenses.
 - **`quadrant.png`**: the risk-versus-reputation quadrant with its four named groups.
 - **`health_score.png`**: the health score formula with its three weights.
 - **`observations.png`**: the four headline findings.
@@ -364,9 +386,11 @@ The images this README is built from. None of them is used inside the report.
 
 Eighteen PNG screenshots exported from Power BI, one per page, 1152-1159 px wide. `P00` to `P15` are the sixteen report pages and `T1`, `T2` are the two tooltip pages at 596x444. The `P` numbers follow the section grouping of the report (network, reputation, safety, deep dives, documentation), not the tab order of the pages, so the file names are the stable reference for a page.
 
----
+<img src="Readme_Assets/divider.svg" width="100%" alt="">
 
-## Team
+<a id="team"></a>
+
+## <img src="Readme_Assets/icon_team.svg" width="30" alt="">&nbsp; Team
 
 Team Maadi: Adham Ashraf as team leader, with Ahmed Sameh and Muhammad Tarek. This is the graduation project of the Route Academy Data Analysis Diploma.
 
