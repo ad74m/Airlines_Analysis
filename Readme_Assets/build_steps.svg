@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="318" viewBox="0 0 1600 318" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect width="1600" height="100%" fill="none"/><text x="0" y="26" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#19181B" letter-spacing="-0.3">Eight steps, five sheets to one report</text><text x="0" y="52" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#6E6A63">Each step produced something the next depends on.</text>
+<g><rect x="0" y="78" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="0" y="78" width="6" height="104" rx="3" fill="#2A7DE1"/>
+<text x="278" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">00</text>
+<text x="24" y="108" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Brief</text>
+<text x="24" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">16 pages, 2 tooltips, 12 tables,</text>
+<text x="24" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">239 measures, 44 visuals asked for</text>
+</g>
+<path d="M 300 130.0 L 312 130.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 308 126.0 L 314 130.0 L 308 134.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="316" y="78" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="316" y="78" width="6" height="104" rx="3" fill="#2E7D6B"/>
+<text x="594" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">01</text>
+<text x="340" y="108" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Sources</text>
+<text x="340" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Five workbooks loaded into</text>
+<text x="340" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Power BI, one grain each</text>
+</g>
+<path d="M 616 130.0 L 628 130.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 624 126.0 L 630 130.0 L 624 134.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="632" y="78" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="632" y="78" width="6" height="104" rx="3" fill="#E09A16"/>
+<text x="910" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">02</text>
+<text x="656" y="108" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Profile</text>
+<text x="656" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Columns, types, blanks and</text>
+<text x="656" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">duplicates before any measure</text>
+</g>
+<path d="M 932 130.0 L 944 130.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 940 126.0 L 946 130.0 L 940 134.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="948" y="78" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="948" y="78" width="6" height="104" rx="3" fill="#E23D3D"/>
+<text x="1226" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">03</text>
+<text x="972" y="108" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Clean</text>
+<text x="972" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Types, dates, blanks, duplicates</text>
+<text x="972" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">and encoding fixed in Power Query</text>
+</g>
+<path d="M 1248 130.0 L 1260 130.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 1256 126.0 L 1262 130.0 L 1256 134.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="1264" y="78" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="1264" y="78" width="6" height="104" rx="3" fill="#5B4B9E"/>
+<text x="1542" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">04</text>
+<text x="1288" y="108" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Model</text>
+<text x="1288" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Twelve tables joined on airline_id,</text>
+<text x="1288" y="152" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">a bridge table, inactive links</text>
+</g>
+<g><rect x="0" y="198" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="0" y="198" width="6" height="104" rx="3" fill="#2A7DE1"/>
+<text x="278" y="232" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">05</text>
+<text x="24" y="228" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Measures</text>
+<text x="24" y="252" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">300 measures in 15 folders: KPIs,</text>
+<text x="24" y="272" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">rankings, labels, checks</text>
+</g>
+<path d="M 300 250.0 L 312 250.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 308 246.0 L 314 250.0 L 308 254.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="316" y="198" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="316" y="198" width="6" height="104" rx="3" fill="#2E7D6B"/>
+<text x="594" y="232" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">06</text>
+<text x="340" y="228" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Design</text>
+<text x="340" y="252" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Every page drawn in Figma as a</text>
+<text x="340" y="272" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">background before any visual</text>
+</g>
+<path d="M 616 250.0 L 628 250.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 624 246.0 L 630 250.0 L 624 254.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="632" y="198" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="632" y="198" width="6" height="104" rx="3" fill="#E09A16"/>
+<text x="910" y="232" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">07</text>
+<text x="656" y="228" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Build</text>
+<text x="656" y="252" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Visuals, slicers, navigation, drill-</text>
+<text x="656" y="272" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">through, bookmarks, tooltips</text>
+</g>
+<path d="M 932 250.0 L 944 250.0" stroke="#C9C3B6" stroke-width="2"/>
+<path d="M 940 246.0 L 946 250.0 L 940 254.0" fill="none" stroke="#C9C3B6" stroke-width="2"/>
+<g><rect x="948" y="198" width="296" height="104" rx="12" fill="#FAF8F2" stroke="#E2DED4"/>
+<rect x="948" y="198" width="6" height="104" rx="3" fill="#E23D3D"/>
+<text x="1226" y="232" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#D9D3C6" text-anchor="end">08</text>
+<text x="972" y="228" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="700" fill="#19181B">Deliver</text>
+<text x="972" y="252" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">Nine reconciliation checks at zero,</text>
+<text x="972" y="272" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#6E6A63">ten decisions logged</text>
+</g>
+</svg>
