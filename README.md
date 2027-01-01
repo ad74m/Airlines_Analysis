@@ -52,16 +52,6 @@ Eight steps took the five sheets to the finished report, and each one produced s
 
 <img src="Readme_Assets/build_steps.png" alt="The eight build steps from brief to delivery" width="100%">
 
-- **00 Brief.** The brief asked for 16 pages, 2 tooltips, 12 tables, 239 measures and 44 visuals. The data arrived cleaned once already, but still carried traps that would break any measure written before they were handled.
-- **01 Sources.** Five workbooks loaded into Power BI: airlines, routes, reviews, accidents and a per-airline safety summary.
-- **02 Profile.** Every table profiled before a single measure existed: columns, data types, blanks, duplicates, and which rows do not belong in a ranking.
-- **03 Clean.** Types, dates, blanks, duplicates and encoding fixed in Power Query, with a decision written down for each trap.
-- **04 Model.** Twelve tables joined on `airline_id`, a bridge table for the routes-to-aircraft many-to-many, and inactive relationships for the alternative keys.
-- **05 Measures.** 300 measures in 15 folders, covering KPIs, rankings, thresholds, dynamic labels and the validation checks.
-- **06 Design.** Every page layout, header bar, card frame and colour drawn in Figma as a background image before any visual was placed.
-- **07 Build.** Visuals, slicers, page navigation, drill-through, bookmarks and tooltip pages placed on those backgrounds.
-- **08 Deliver.** Nine reconciliation checks at zero, ten data decisions logged on page P15, then documentation and the presentation.
-
 <img src="Readme_Assets/divider.svg" width="100%" alt="">
 
 <a id="dashboard-gallery"></a>
