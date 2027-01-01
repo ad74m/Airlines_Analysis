@@ -12,16 +12,12 @@
 
 <br>
 
-<table>
-<tr>
-<td align="center" width="130"><a href="#overview"><img src="Readme_Assets/icon_overview.svg" width="40" alt=""><br><b>Overview</b></a></td>
-<td align="center" width="130"><a href="#dashboard-gallery"><img src="Readme_Assets/icon_dashboard-gallery.svg" width="40" alt=""><br><b>Dashboards</b></a></td>
-<td align="center" width="130"><a href="#data-model"><img src="Readme_Assets/icon_data-model.svg" width="40" alt=""><br><b>Data Model</b></a></td>
-<td align="center" width="130"><a href="#analytical-method"><img src="Readme_Assets/icon_analytical-method.svg" width="40" alt=""><br><b>Method</b></a></td>
-<td align="center" width="130"><a href="#key-observations"><img src="Readme_Assets/icon_key-observations.svg" width="40" alt=""><br><b>Findings</b></a></td>
-<td align="center" width="130"><a href="#team"><img src="Readme_Assets/icon_team.svg" width="40" alt=""><br><b>Team</b></a></td>
-</tr>
-</table>
+[![Overview](https://img.shields.io/badge/Overview-2880E4?style=for-the-badge)](#overview)
+[![Dashboards](https://img.shields.io/badge/Dashboards-1EA68C?style=for-the-badge)](#dashboard-gallery)
+[![Data Model](https://img.shields.io/badge/Data_Model-F5A623?style=for-the-badge)](#data-model)
+[![Method](https://img.shields.io/badge/Method-E23E3E?style=for-the-badge)](#analytical-method)
+[![Findings](https://img.shields.io/badge/Findings-8C62DC?style=for-the-badge)](#key-observations)
+[![Team](https://img.shields.io/badge/Team-6B7280?style=for-the-badge)](#team)
 
 </div>
 
