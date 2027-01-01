@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="Readme_Assets/hero.svg" alt="Airlines Analysis: Routes, Reviews, Safety" width="100%">
+<img src="Readme_Assets/hero.png" alt="Airlines Analysis: Routes, Reviews, Safety" width="100%">
+
+<br>
+
+<img src="Readme_Assets/tools.png" alt="Tools" width="420">
 
 <br>
 
@@ -37,7 +41,7 @@
 
 **What was built.** A single Power BI report: **16 report pages plus 2 tooltip pages**, a **12-table star-style model** fed by five cleaned workbooks, and **300 DAX measures in 15 display folders**. One airline dimension drives routes, reviews and accidents, so every page reads the same airline the same way.
 
-<img src="Readme_Assets/coverage.svg" alt="Only 90 of 12,188 airlines are covered by all three lenses" width="100%">
+<img src="Readme_Assets/coverage.png" alt="Only 90 of 12,188 airlines are covered by all three lenses" width="100%">
 
 > [!IMPORTANT]
 > Only **90 airlines** of 12,188 have routes, reviews and a safety record together. The report is built around this fact rather than hiding it: the Executive Summary page shows the coverage of each lens before any comparison starts.
@@ -70,7 +74,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_network.svg" alt="Network, 5 pages" width="100%">
+<img src="Readme_Assets/section_network.png" alt="Network, 5 pages" width="100%">
 
 <table>
 <tr>
@@ -89,7 +93,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_reputation.svg" alt="Reputation, 3 pages" width="100%">
+<img src="Readme_Assets/section_reputation.png" alt="Reputation, 3 pages" width="100%">
 
 <table>
 <tr>
@@ -104,7 +108,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_safety.svg" alt="Safety, 2 pages" width="100%">
+<img src="Readme_Assets/section_safety.png" alt="Safety, 2 pages" width="100%">
 
 <table>
 <tr>
@@ -115,7 +119,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_deepdives.svg" alt="Deep Dives, 4 pages" width="100%">
+<img src="Readme_Assets/section_deepdives.png" alt="Deep Dives, 4 pages" width="100%">
 
 <table>
 <tr>
@@ -130,7 +134,7 @@ The Home page is the navigation hub: 15 page cards grouped by lens, the All / Ac
 
 <br>
 
-<img src="Readme_Assets/section_docs.svg" alt="Documentation and Tooltips, 3 pages" width="100%">
+<img src="Readme_Assets/section_docs.png" alt="Documentation and Tooltips, 3 pages" width="100%">
 
 <table>
 <tr>
@@ -361,16 +365,17 @@ The same eighteen pages with the title, subtitle and visual captions drawn into 
 
 The images this README is built from. None of them is used inside the report.
 
-- **`hero.svg` / `hero.png`**: the title banner at the top, drawn as a boarding pass with the four headline counts and the 90-airline badge.
+- **`hero.png`**: the title banner at the top, drawn as a boarding pass with the four headline counts and the 90-airline badge.
+- **`tools.png`**: the Tools header above the tool badges.
 - **`stats.png`**: the six-number strip under the banner: airlines, routes, reviews, safety events, measures and pages.
 - **`Airlines_Data_Model.svg` / `Airlines_Data_Model.png`**: the entity-relationship diagram in the Data Model section, drawn in one colour on a light ground with a thin frame around every table. The SVG draws itself once on load and stays still when the reader asks for reduced motion; the PNG is the same diagram as a still image.
 - **`build_steps.png` / `build_steps.svg`**: the eight build steps, from brief to delivery.
 - **`sources_pipeline.png` / `sources_pipeline.svg`**: the five workbooks feeding the twelve tables.
 - **`data_traps.png` / `data_traps.svg`**: the ten data traps and the decision taken for each.
 - **`icon_*.svg`** (9 files): the section icons used in the navigation table and in the section headings.
-- **`section_*.svg`** (5 files) with matching `.png`: the coloured banners that open each part of the gallery (network, reputation, safety, deep dives, documentation).
+- **`section_*.png`** (5 files): the coloured banners that open each part of the gallery (network, reputation, safety, deep dives, documentation).
 - **`divider.svg`**: the thin divider between sections.
-- **`coverage.png` / `coverage.svg`**: the coverage chart in the overview, showing how few airlines carry all three lenses.
+- **`coverage.png`**: the coverage chart in the overview, showing how few airlines carry all three lenses.
 - **`quadrant.png`**: the risk-versus-reputation quadrant with its four named groups.
 - **`health_score.png`**: the health score formula with its three weights.
 - **`observations.png`**: the four headline findings.
